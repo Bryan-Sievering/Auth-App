@@ -1,0 +1,18 @@
+HTML
+<div class="dashboard-container">
+  <h1>User Dashboard</h1>
+  
+  @if (authService.currentUser()) {
+    <div class="user-info">
+      <p><strong>Welcome!</strong></p>
+      <p>Logged in as: {{ authService.currentUser()?.email }}</p>
+      <p>User ID: {{ authService.currentUser()?.uid }}</p>
+    </div>
+  } @else {
+    <p>Loading user data...</p>
+  }
+
+  <button class="logout-btn" (click)="authService.logout()">
+    Sign Out
+  </button>
+</div>

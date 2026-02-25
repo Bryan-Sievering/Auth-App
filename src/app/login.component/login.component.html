@@ -1,0 +1,10 @@
+HTML
+<div class="auth-box">
+  <h2>Auth App</h2>
+  <input #email type="email" placeholder="Email Address">
+  <input #pass type="password" placeholder="Password">
+  <div class="actions">
+    <button (click)="authService.login(email.value, pass.value)">Sign In</button>
+    <button (click)="authService.register(email.value, pass.value)">Register</button>
+  </div>
+</div>
